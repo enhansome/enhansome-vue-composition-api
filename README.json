@@ -15,11 +15,11 @@
             "id": 137078487,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:19:16Z",
-            "open_issues": 991,
+            "last_commit": "2026-11-28T11:10:31Z",
+            "open_issues": 997,
             "owner": "vuejs",
             "repo": "core",
-            "stars": 55181,
+            "stars": 55096,
             "topics": []
           },
           "first_seen": "2026-08-28T20:56:30.707Z"
@@ -333,7 +333,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:03:20.779Z",
+    "last_updated": "2026-11-28T17:38:33.754Z",
     "original_repository_info": {
       "archived": false,
       "description": "🚀 A curated list of awesome things related to vue composition api",
